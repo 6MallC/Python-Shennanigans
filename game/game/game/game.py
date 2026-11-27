@@ -2,7 +2,7 @@ from code import interact
 from xml.etree.ElementInclude import include
 
 import pygame, sys, time, random
-# that bottom import SCREW THAT THING
+# that bottom import SCREW THAT THING (didnt want me to use it) 
 from pygame.locals import *
 
 # Set up pygame.
