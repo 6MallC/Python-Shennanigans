@@ -3,6 +3,7 @@ from xml.etree.ElementInclude import include
 
 import pygame, sys, time, random
 # that bottom import SCREW THAT THING (didnt want me to use it) 
+# that bottom import SCREW THAT THING
 from pygame.locals import *
 
 # Set up pygame.
