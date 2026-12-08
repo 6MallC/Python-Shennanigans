@@ -1,0 +1,52 @@
+
+def factorial(n):
+    result = 1
+    for i in range(1, n + 1):
+        result *= i
+    return result
+# could also be done through recursion
+print(factorial(5))
+
+def sort(arr):
+    n= len(arr)
+    for i in range(n):
+        for j in range(0,n-i-1):
+            if arr[j] > arr[j+1]:
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+    return arr
+
+print(sort([1,2,3,24,35]))
+
+def countFile(file):
+    try:
+        with open(file,'r') as filed:
+            text = filed.read()
+            words = text.split()
+            return len(words)
+    except FileNotFoundError:
+        return "no file lmao"
+
+print(countFile("C:/Users/conbr/OneDrive/Documents/Python Class Connor Mall/Python-Shennanigans/Chapter 11/the_funny.txt"))
+
+# WHAT DO YOU MEEEEEAAN UNDERSCORES DEFINE ACCESS MODIFIERS
+# args on class define subclass
+class Car():
+    def __init__(self):
+        self.__speed = 0
+    def start(self):
+        self.__speed = 20
+        print("starting the car")
+    def accelerate(self):
+        self.__speed += 20
+        print("faster faster faster faster")
+    def stop(self):
+        self.__speed = 0
+        print("aw man")
+
+class ElectricCar(Car):
+    def accelerate(self):
+        return print("Acceleration but silent")
+
+Car().start()
+ElectricCar().accelerate()
+
